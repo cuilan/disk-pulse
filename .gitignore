@@ -1,0 +1,32 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+.idea
+# Test binary, built with `go test -c`
+*.test
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+logs
+.DS_Store
+
+.vscode
+coverage.html
+
+# IDE-specific
+.idea/
+.vscode/
+.cursor/
+
+# Log files
+*.log
+logs/
+
+# Frontend dependencies
+node_modules/
+web/node_modules/
+
+# Frontend build metadata
+web/tsconfig.tsbuildinfo

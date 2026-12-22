@@ -1,0 +1,19 @@
+[Unit]
+Description=disk-pulse-kernel
+Documentation=https://github.com/cuilan/disk-pulse
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/disk-pulse
+ExecStart=/opt/disk-pulse/disk-pulse-kernel --config-dir /var/lib/disk-pulse
+Restart=on-failure
+RestartSec=5
+EnvironmentFile=-/etc/disk-pulse/disk-pulse-kernel.env
+# 索引整盘时通常需要读取权限，默认以 root 运行；如只索引可读目录可改为专用用户
+User=root
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target
