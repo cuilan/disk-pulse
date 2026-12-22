@@ -1,7 +1,7 @@
 # disk-pulse
 
 <p align="center">
-  <img src="doc/octopus.png" alt="disk-pulse mascot" width="180" />
+  <img src="doc/logo.png" alt="disk-pulse logo" width="160" />
 </p>
 
 disk-pulse 是一款面向个人电脑、工作站和服务器的**磁盘扫描、文件索引与标签管理工具**。它为本地磁盘建立可检索的文件索引，并通过内置 Web 管理端提供搜索、标签、自动打标、扫描任务和主机磁盘资产查看能力。
@@ -85,5 +85,3 @@ disk-pulse-<产品>_<版本>_<系统>_<架构>[.exe].sha256
 ## 仓库说明
 
 `disk-pulse-kernel` 是私有源码仓库，不开放源代码。本仓库 `disk-pulse` 用于公开发布功能说明、使用文档、版本更新日志和二进制 Release，详细技术实现不在本仓库中展开。
-
-这只小章鱼会在后续文档与发布页面中继续陪着这个项目。
